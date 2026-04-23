@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chat Application</title>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+<body>
+<table>
+    <tr>
+        <td colspan="2">
+            <input type="text" id="username" placeholder="username"/>
+            <button type="button" onclick="connect()">Connect</button>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <textarea rows="10" cols="80" readonly="true" id="log"></textarea>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <input type="text" size="50" id="msg" placeholder="message"/>
+            <button type="button" onclick="send()">Send</button>
+        </td>
+    </tr>
+</table>
+</body>
+<script src="webSocket.js"></script>
+</html>

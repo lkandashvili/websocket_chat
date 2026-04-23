@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact name="demo:war">
+    <output-path>$PROJECT_DIR$/out/artifacts/demo_war</output-path>
+    <root id="root">
+      <element id="directory" name="demo" />
+    </root>
+  </artifact>
+</component>

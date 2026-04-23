@@ -1,0 +1,40 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+}
+
+table {
+    border-collapse: collapse;
+    margin: 20px auto;
+
+}
+
+td {
+    padding: 10px;
+}
+input[type="text"],
+textarea {
+    padding: 10px;
+    font-size: 14px;
+}
+
+#id,
+#username {
+    width: 200px;
+    padding: 10px 15px;
+}
+
+#log {
+    width: 600px;
+    height: 400px;
+}
+
+button {
+    padding: 10px;
+    font-size: 16px;
+}
+#msg {
+    width: 300px;
+
+}
